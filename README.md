@@ -1,35 +1,45 @@
 # Daily DSA Practice 🚀
 
-One problem a day in C++, with the approach and complexity written down for revision.
+One problem a day in **Java** (started in C++), with the approach and complexity written down for revision.
 
-**Following:** [Striver's A2Z DSA Sheet](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2)
+**Question list:** [QUESTIONS.md](QUESTIONS.md): 16 topics, each going 🟢 Basics → 🟡 Easy → 🟠 Medium → 🔴 Hard.
 
 ## 📈 Progress
 
 | Topic | Solved |
 |---|---|
+| 00 · Java Basics & Patterns | 0 |
 | 01 · Arrays | 8 |
 | 02 · Strings | 0 |
-| 03 · Sorting & Searching | 0 |
-| 04 · Two Pointers & Sliding Window | 0 |
-| 05 · Hashing | 0 |
-| 06 · Recursion & Backtracking | 0 |
-| 07 · Linked List | 0 |
-| 08 · Stack & Queue | 0 |
-| 09 · Trees | 0 |
-| 10 · Heap | 0 |
-| 11 · Graphs | 0 |
-| 12 · Dynamic Programming | 0 |
+| 03 · Math & Bit Manipulation | 0 |
+| 04 · Sorting & Binary Search | 0 |
+| 05 · Two Pointers & Sliding Window | 0 |
+| 06 · Hashing | 0 |
+| 07 · Recursion & Backtracking | 0 |
+| 08 · Linked List | 0 |
+| 09 · Stack & Queue | 0 |
+| 10 · Trees & BST | 0 |
+| 11 · Heap / Priority Queue | 0 |
+| 12 · Greedy | 0 |
+| 13 · Graphs | 0 |
+| 14 · Dynamic Programming | 0 |
+| 15 · Advanced (Trie, Union-Find, Segment Tree) | 0 |
 | **Total** | **8** |
 
 ## 🔁 Daily routine
 
 1. **Revise (10 min):** re-read the `Approach` line of 2 old problems.
 2. **Solve (30–40 min):** 1 new problem. Stuck for 20 min → read hint, understand, then write it yourself.
-3. **Log + commit:** add a row below, then `git commit -m "Day N: <problem> (<topic>)"`.
+3. **Log + commit:** tick it in [QUESTIONS.md](QUESTIONS.md), add a row below, then `git commit -m "Day N: <problem> (<topic>)"`.
 4. **Sunday:** re-solve every problem marked ✅ in *Revisit* without looking.
 
-New file? Copy [`TEMPLATE.cpp`](TEMPLATE.cpp) into the topic folder as `NNN_problem_name.cpp`.
+## 📁 How files are named
+
+- One folder per topic, named as in [QUESTIONS.md](QUESTIONS.md), e.g. `06-Hashing/`.
+- New file: copy [`TEMPLATE.java`](TEMPLATE.java) to `<topic folder>/QNNN_ProblemName.java` and rename the class to match.
+  Java class names can't start with a digit, hence the `Q`. Number continues inside each folder (Arrays is at `Q009` next).
+- Run it: `java 01-Arrays/Q009_SecondLargest.java` (Java 11+ runs a single file directly, no `javac` needed).
+- `001`–`008` in `01-Arrays/` are the original C++ solutions.
 
 ## 📒 Log
 
