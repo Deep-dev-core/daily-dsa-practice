@@ -1,4 +1,8 @@
-// Problem Statement:  Find unique element and every element occur twice except one 
+// Problem: Find the unique element (every other element occurs twice)
+// Link: -
+// Difficulty: Easy | Date: 2025-11-02
+// Approach: XOR all elements; pairs cancel (a^a=0), unique one remains
+// Time: O(n)  Space: O(1)
 
 
 #include<iostream>

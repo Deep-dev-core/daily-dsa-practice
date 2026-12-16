@@ -1,4 +1,8 @@
-// Problem statement: Union the two arrays without duplicate values inside given arrays
+// Problem: Union of two arrays without duplicates
+// Link: -
+// Difficulty: Easy | Date: 2025-11-02
+// Approach: push both arrays into one, then sort
+// Time: O((n+m) log(n+m))  Space: O(n+m)
 
 #include<iostream>
 #include<vector>

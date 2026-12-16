@@ -1,4 +1,8 @@
-// Problem Statement: Reverse an Array
+// Problem: Reverse an Array
+// Link: -
+// Difficulty: Easy | Date: 2025-11-02
+// Approach: two pointers from both ends, swap and move inward
+// Time: O(n)  Space: O(1)
 
 #include<iostream>
 #include<vector>

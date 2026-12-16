@@ -1,4 +1,8 @@
-// Problem Statement: find extremes in an Array
+// Problem: Print extremes of an Array (first,last,second,second-last...)
+// Link: -
+// Difficulty: Easy | Date: 2025-11-02
+// Approach: two pointers i=0, j=n-1, print both and move inward
+// Time: O(n)  Space: O(1)
 
 #include<iostream>
 #include<vector>

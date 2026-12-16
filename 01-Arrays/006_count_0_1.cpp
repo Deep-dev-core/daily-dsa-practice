@@ -1,4 +1,8 @@
-// Problem Statement : Find number of 0 and 1 in given array
+// Problem: Count number of 0s and 1s in an Array
+// Link: -
+// Difficulty: Easy | Date: 2025-11-02
+// Approach: single pass with two counters
+// Time: O(n)  Space: O(1)
 
 
 #include<iostream>

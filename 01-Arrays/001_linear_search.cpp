@@ -1,4 +1,8 @@
-// Problem Statement: Linear Search in an Array
+// Problem: Linear Search in an Array
+// Link: -
+// Difficulty: Easy | Date: 2025-11-02
+// Approach: scan every element, compare with key
+// Time: O(n)  Space: O(1)
 
 #include<iostream>
 #include<vector>

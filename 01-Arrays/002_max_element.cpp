@@ -1,4 +1,8 @@
-// Problem Statement: Maximum number in an Array
+// Problem: Maximum number in an Array
+// Link: -
+// Difficulty: Easy | Date: 2025-11-02
+// Approach: track running max starting from INT_MIN
+// Time: O(n)  Space: O(1)
 
 #include<iostream>
 #include<vector>

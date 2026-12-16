@@ -1,4 +1,8 @@
-// Problem Statement: Minimum number in an Array
+// Problem: Minimum number in an Array
+// Link: -
+// Difficulty: Easy | Date: 2025-11-02
+// Approach: track running min starting from INT_MAX
+// Time: O(n)  Space: O(1)
 
 #include<iostream>
 #include<vector>
